@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="addTabFocus()">
+
+    <main>
+        <h1>Interactive Photo Gallery</h1>
+
+        <div id="image">
+            Hover over or focus on an image below to display here.
+        </div>
+
+        <div class="gallery">
+
+            <img class="preview"
+                 src="https://picsum.photos/id/237/400/300"
+                 alt="A black dog looking at the camera"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+            <img class="preview"
+                 src="https://picsum.photos/id/10/400/300"
+                 alt="A beautiful mountain landscape"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+            <img class="preview"
+                 src="https://picsum.photos/id/15/400/300"
+                 alt="Green forest with tall trees"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+            <img class="preview"
+                 src="https://picsum.photos/id/28/400/300"
+                 alt="A peaceful lake surrounded by nature"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+            <img class="preview"
+                 src="https://picsum.photos/id/29/400/300"
+                 alt="A beautiful beach with ocean water"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+                 
+
+            <img class="preview"
+                 src="https://picsum.photos/id/40/400/300"
+                 alt="A close view of a green plant"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
